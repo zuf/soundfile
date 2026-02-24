@@ -5,8 +5,8 @@ authors:
   - mjago <martyn.jago@btinternet.com>
 
 libraries:
-  libsndfile: ~> 1.0.26
+  libsndfile: ~> 1.2.22
 
-crystal: 0.20.1
+crystal: 1.0.0
 
 license: MIT

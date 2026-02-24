@@ -9,3 +9,6 @@
 /shard.lock
 /wave.wav
 /spec/data/write.wav
+spec/data/write.ogg
+spec/data/write3.wav
+spec/data/write5.wav
